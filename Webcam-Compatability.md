@@ -1,6 +1,6 @@
 Welcome to the gspro-garmin-connect-v2 wiki!
 
-Here you can find a list of reported working webcams with the putting app.
+Here you can find a list of reported compatability status of webcams with the putting app.
 
 | Maker | Model | FPS | Status | Comment |
 | ------------- | ------------- |--- |---|---|
