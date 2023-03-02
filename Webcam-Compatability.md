@@ -2,7 +2,13 @@ Welcome to the gspro-garmin-connect-v2 wiki!
 
 Here you can find a list of reported compatability status of webcams with the putting app.
 
-| Maker | Model | FPS | Status | Comment |
+Currently the app requires 640 x 480 @YUV2 codec.
+
+| Maker | Model | max FPS | Status | Comment |
 | ------------- | ------------- |--- |---|---|
-| Logitech | 920 | 30 | ok |--|
 | CSL| T300| 30 | ok |--|
+| ivCAM| ios app| 60 (free) | ok |max. FPS depending on used phone camera|
+| DroidCam| ios/android app| 30 (free) | ok |max. FPS depending on used phone camera|
+| Logitech | 920 | 30 | ok |--|
+| Logitech | StreamCam| 30 | ok |60 FPS not working as it is only for MJPEG codec|
+| Sony| PS3 Eye| 60| ok |--|
