@@ -6,6 +6,7 @@ Currently the app requires 640 x 480 @YUV2 codec.
 
 | Maker | Model | max FPS | Status | Comment |
 | ------------- | ------------- |--- |---|---|
+| Anker| PowerConf C200| 30 | ok |--|
 | CSL| T300| 30 | ok |--|
 | DroidCam| ios/android app| 30 (free) | ok |max. FPS depending on used phone camera|
 | ivCAM| ios app| 60 (free) | ok |max. FPS depending on used phone camera|
