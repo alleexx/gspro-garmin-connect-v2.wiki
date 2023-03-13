@@ -2,7 +2,7 @@ Welcome to the gspro-garmin-connect-v2 wiki!
 
 Here you can find a list of reported compatability status of webcams with the putting app.
 
-Currently the app requires 640 x 480 @YUV2 codec.
+Currently the app requires 640 x 480 @YUY2 codec.
 
 | Maker | Model | max FPS | Status | Comment |
 | ------------- | ------------- |--- |---|---|
