@@ -10,6 +10,9 @@ Currently the app requires 640 x 480 @YUY2 codec.
 | CSL| T300| 17| ok |does not reach 30 FPS|
 | DroidCam| ios/android app| 30 (free) | ok |max. FPS depending on used phone camera|
 | ivCAM| ios app| 60 (free) | ok |max. FPS depending on used phone camera|
-| Logitech | 920 | 30 | ok |--|
-| Logitech | StreamCam| 30 | ok |60 FPS not working as it is only for MJPEG codec|
+| Logitech | c270 | 24 | ok |--|
+| Logitech | c920 | 30 | ok |--|
+| Logitech | c922 | 60 | ok | 60 FPS only in MJPEG Mode with setting manual resolution in config.ini |
+| Logitech | StreamCam| 30 | ok |60 FPS only in MJPEG Mode with setting manual resolution in config.ini |
 | Sony| PS3 Eye| 60| ok |--|
+| Sony| PS4 Camera|120| ok |PS4 mode must be enabled in config.ini|
