@@ -1,6 +1,6 @@
 Welcome to the gspro-garmin-connect-v2 wiki!
 
-Here you can find a list of reported compatability status of webcams with the putting app.
+Here you can find a list of reported compatability status of webcams with the putting app. I have listed the webcam which were reported to me to work - I can not guarantee these are working in your setup though.
 
 The app defaults to 640 x 480 @MJPEG codec (compressed image) if MJPEG mode is enabled or 640 x 480 @YUY2 codec (uncompressed image) without MJPEG. MJPEG mode does not autodetect FPS and best reolution by default so you might need to edit it in config.ini for best resolution @ best FPS setting.
 
